@@ -1,0 +1,34 @@
+{
+  "revision": "morning",
+  "source": "pier-log-0918.json",
+  "entries": [
+    {
+      "id": "river-listener",
+      "callcode": "K1ABC",
+      "aliases": [
+        "K1ABG"
+      ],
+      "band": "vhf",
+      "minute": 535,
+      "receiver": "North pier reception log"
+    },
+    {
+      "id": "garage-listener",
+      "callcode": "K1XBQ",
+      "aliases": [],
+      "band": "uhf",
+      "minute": 518,
+      "receiver": "Town hall receiving log"
+    },
+    {
+      "id": "check-unreadable",
+      "callcode": "??",
+      "aliases": [
+        "K1ABG"
+      ],
+      "band": "vhf",
+      "minute": 535,
+      "receiver": "North pier reception log"
+    }
+  ]
+}
